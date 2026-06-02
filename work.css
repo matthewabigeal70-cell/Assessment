@@ -1,0 +1,181 @@
+
+/*
+ #shop-wrapper {border: 2px; border-color: solid black;}
+li {color: red;}
+.pastry-list >li {color: blue;
+font-weight: bold;}
+.pastry-list ul li{
+    color: green;font-weight: normal;
+}
+h2 + p{
+/* text-decoration: underline; 
+} */
+/* .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+ }
+ .normal{
+    border: 2px solid black;
+ }
+ .relative{
+    position: relative;
+    top: 10px;
+    left: 10px;
+ }
+ .absolute{
+    position: absolute;
+    top: 20px;
+    left: 20px;
+ } */
+/* .relative-parent {
+    position: relative;
+    background-color: skyblue;
+    width: 350px;
+    border: 3px solid rgb(40, 40, 97);
+    height: 130px;
+  }
+  .absolute-child{
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    padding: 15px;
+    color: white;
+  }
+    .absolute-center{position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    /* } */
+/* .RiceCookingSteps{
+     position: relative;
+     background-color: white;
+     width: 300px;
+     height: 270px;
+}
+
+ .step1{
+ position: absolute;
+ top: 10px;
+ right: 20px;
+ padding: 15px;
+ color: black;
+ background-color: skyblue;
+} */
+
+/* .step2{
+ position: absolute;
+ top: 20px;
+ font-weight: bold;
+ color: black;
+ padding: 15px;background-color: blue;
+}
+
+.step3{
+ position: absolute;
+ color: blue;
+ background-color: black;
+ top: 50%;
+ bottom: 50%;
+ left: 40%; */
+
+
+/* .step4{position: absolute;
+;bottom: 0px;padding: 15px;color: peru;
+background-color: red;}
+.step5{position: absolute;
+left: 200px;
+bottom:0px;
+color: white;
+background-color: green;
+} */
+
+
+/* **flexbox  */
+
+/* CSS  Flexbox (Flexible Box Layout) is ome of the most powerful tools in CSS for building responsi 
+ve and flexible web layouts. It allows you to create complex layouts with ease, and it provides a lot of control over how elements are arranged and sized within a container. Here are some key features of Flexbox:*/
+/* The core concept;The Two Axes*/
+/*To master Flexbox, you need to understand the two axes: the main axis and the cross axis. The main axis is the primary axis along which flex items are laid out, while the cross axis is perpendicular to it. By default, the main axis is horizontal (left to right), but you can change it to vertical (top to bottom) using the flex-direction property.*/
+/* When you use Flexbox, everything revoves around these two axes. You can control how flex items are aligned, spaced, and sized along both axes using various Flexbox properties. For example, you can use justify-content to control the alignment of items along the main axis, and align-items to control the alignment along the cross axis. */
+/* *-> The main axis: The primary direction your items flow.if your items are in a row,the main axis is horizontal. If your items are in a column, the main axis is vertical. */
+
+/* * -> The cross axis: The secondary direction, perpendicular to the main axis. If your items are in a row, the cross axis is vertical. If your items are in a column, the cross axis is horizontal. */
+
+
+
+/*2. The flex container and flex items
+Flexbox works on a parent-child relationship.
+Flex Container (The parent element): You activate flexbox by setting display:flex on a parent element
+
+Flex Items (The child elements): The direct children of the flex container become flex items. These items can be arranged and sized using various Flexbox properties.
+*/
+
+/* 3. Flexbox properties
+These are the rules you apply to the parent box to control the overall layout of its children. 
+
+display: flex;
+Turns the element into a flex container, enabling the use of Flexbox properties on its children,justify content
+aligns items along the main axis. It accepts values like flex-start, flex-end, center, space-between, space-around, and space-evenly.
+Values: stretch (default), flex-start, flex-end, center, baseline, and first baseline.
+ 
+Flex wrap
+by default, flex items will try to squeeze onto one line. This property allows them to wrap onto multiple lines if there isn't enough room.
+
+values : nowrap (default), wrap, and wrap-reverse.
+
+
+4. Properties for the flex items (children)
+These rules are applied to the child elements of the flex container to control their individual behavior within the layout.
+
+flex grow
+
+Dictates how much the remaining space an item should take up relative to other items. A value of 1 means the item will grow to fill available space, while a value of 0 means it will not grow.
+Example : if all items have flex grow: 1,they share space equally. if one has flex grow::after 
+
+
+flex shrink
+Determines how much an item should shrink when there isn't enough space in the container.
+
+Flex-basis 
+
+sets the initial size of a flex item before any remaining space is distributed. It can be specified in pixels, percentages, or as auto (the default), which means the size will be based on the item's content.
+
+
+flex (Shorthand)
+
+   Combines flex-grow, flex-shrink, and flex-basis into a single property for convenience. The syntax is flex: [flex-grow] [flex-shrink] [flex-basis]. For example, flex: 1 0 200px; means the item will grow to fill
+   align-self
+Allows you to override the align-items property for individual flex items, giving you control over their alignment along the cross axis. It accepts the same values as align-items (stretch, flex-start, flex-end, center, baseline, and first baseline).
+*/
+
+
+
+ul{
+   list-style: none;
+  
+   margin: 0;
+   padding: 0;
+}
+
+.navbar {
+   display: flex;
+   flex-direction: row;
+   justify-content: space-between;
+   align-items: center;
+   background-color: black;
+   padding: 10px 20px;
+   color: white;
+}
+
+.nav-links {
+   display: flex;
+   gap: 20px;
+}
+
+.nav-links a {
+   color: white;
+   text-decoration: none;
+}

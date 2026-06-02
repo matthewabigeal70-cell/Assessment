@@ -1,0 +1,68 @@
+/* h3 { */
+    /* background-color: blue;
+    font-size: 24px;
+    color: violet; */
+/* } */
+/* p {
+    color: red;
+}
+.class1 {
+    background-color: green;
+    font-size: 18px;
+}  */ 
+/* * {
+    color: red;
+    margin: 10px;
+}
+.Highlight {
+    background-color: green;
+    font-size: 18px;
+}
+.Second {
+    background-color: blue;
+    font-size: 24px;
+} */
+ /* *The ID selector */
+/* #main-navigation {
+    background-color: blue;
+    padding: 0;
+    margin: 0;
+    color: white;
+}
+/* This target only the special <p> elements */
+/* #special { */
+    /* color: red;
+    font-size: 18px;
+    border: 1px;  */
+/* } */
+
+/* ? Combinator selector */
+/* *if basic selectors are the simple hooks you use to grab an element< combinator selectors allow you to target elements based on their relationship to other elements */
+/* To understand combinators, it helps to think of your HTML as a family tree. Elements can have parents, children, siblings, etc. Combinators allow you to target elements based on these relationships */
+/* * Descendant combinator (space) */
+/* The  descendant combinator targets elements that are descendants of a specified element. it tells the browser to look for elements that are nested inside the specified element.it doesn't matter how many levels deep they are.it could be a child, grandchild, etc. */
+/* .article > p, .try-sola{
+    color: red; */
+    
+/* .water .pepper{
+    background-color: rgb(13, 14, 66);
+    color: yellow;
+}
+.water h2 {
+    color: red;
+} 
+
+.water h3.tomato {
+    background-color: red;
+    color: white;
+} */
+  /* Adjacent sibling combinator(+) 
+ The adjacent sibling combinator (+) targets an element that is immediately preceded by a specified element. -->
+       */
+       /* Select the <p> that is directly next tothe <h2> */
+       /* Only the first <p> that follows an <h2> will be selected */
+       h2 + p {
+        color: red;
+        margin-top: 0;
+        font-size: 18px;
+       }
